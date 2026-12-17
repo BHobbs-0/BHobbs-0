@@ -434,6 +434,11 @@ async function main() {
 
     const pbiOverview = path.join(srcDir, "pressure-overview.png");
 
+    // Transparent 840x1 spacer so Table 2's right text column matches Table 1's 840px image width on GitHub
+    const spacerPath = path.join(FIG_OUT, "spacer.png");
+    fs.writeFileSync(spacerPath, encodeRgbaPng(Buffer.alloc(840 * 4), 840, 1));
+    console.log(`${path.relative(ROOT, spacerPath)}  840x1  1 KB`);
+
     // 2. Render 8 framed figures with single 1px GitHub-matched border & 12px radius
     for (const [theme, border, cardBg] of [
       ["light", "#d0d7de", "#ffffff"],
@@ -470,14 +475,14 @@ async function main() {
         </div>`
       );
 
-      // TSM 9-measure correlation strip (420px CSS -> 840px @2x)
+      // TSM 9-measure correlation strip matched to exact 420x340 CSS (840x680 @2x) card size
       const tsmSrc = theme === "light" ? tsmLightCrop : tsmDarkCrop;
       renderFrame(
         browser,
         `tsm-${theme}.png`,
         420,
-        `<div style="width:420px;border:1px solid ${border};border-radius:12px;overflow:hidden;background:${sampleCornerHex(tsmSrc)};padding:14px;">
-          <img src="${pathToFileURL(tsmSrc).href}" style="width:100%;height:auto;display:block;">
+        `<div style="width:420px;height:340px;border:1px solid ${border};border-radius:12px;overflow:hidden;background:${sampleCornerHex(tsmSrc)};padding:14px;display:flex;align-items:center;justify-content:center;">
+          <img src="${pathToFileURL(tsmSrc).href}" style="max-width:100%;max-height:100%;object-fit:contain;display:block;">
         </div>`
       );
     }
