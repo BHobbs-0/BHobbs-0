@@ -74,7 +74,9 @@ Analyses two years of Regulator of Social Housing Tenant Satisfaction Measures a
 
 ## Stack & Domain
 
-- **BI & Data Engineering:** SQL · Power BI (DAX, Power Query, star-schema modelling) · Excel · Python data validation
-- **Statistical & ML Analysis:** Python (`pandas`, `scikit-learn`, `statsmodels`, `SciPy`, `Matplotlib`) · dominance analysis · forecasting · GitHub Actions
+![SQL](https://img.shields.io/badge/SQL-2A3442?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-2A3442?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-2A3442?style=flat-square) ![Power Query](https://img.shields.io/badge/Power_Query-2A3442?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-2A3442?style=flat-square)
+<br>
+![Python](https://img.shields.io/badge/Python-2A3442?style=flat-square&logo=python&logoColor=93C1F8) ![pandas](https://img.shields.io/badge/pandas-2A3442?style=flat-square&logo=pandas&logoColor=93C1F8) ![scikit-learn](https://img.shields.io/badge/scikit--learn-2A3442?style=flat-square&logo=scikitlearn&logoColor=93C1F8) ![statsmodels](https://img.shields.io/badge/statsmodels-2A3442?style=flat-square) ![SciPy](https://img.shields.io/badge/SciPy-2A3442?style=flat-square&logo=scipy&logoColor=93C1F8) ![Matplotlib](https://img.shields.io/badge/Matplotlib-2A3442?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-2A3442?style=flat-square&logo=jupyter&logoColor=93C1F8) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2A3442?style=flat-square&logo=githubactions&logoColor=93C1F8)
+
 - **Housing & Regulatory:** RSH Statistical Data Return (SDR) · Tenant Satisfaction Measures (TSMs) · EPC & English Housing Survey data
 - **Credentials:** IBM Data Science Professional Certificate
