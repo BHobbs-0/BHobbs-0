@@ -1,10 +1,10 @@
-I've spent almost ten years in English social housing. I started on the phones in customer service, moved into complaints, and progressed into data, so I know what sits behind the numbers. Day to day I build reporting and analysis in SQL and Power BI, and I led my previous landlord's annual Statistical Data Return (SDR) to the regulator. Outside work I build open-data tools and models covering England's social housing stock.
+I've spent almost ten years in English social housing. I started on the phones in customer service, moved into complaints and then into data, so I know what sits behind the numbers. Day to day I build Power BI reports, and I led my previous landlord's annual Statistical Data Return (SDR) to the Regulator of Social Housing. Outside work I publish open-data tools and analysis on England's housing stock.
 
 **[Live Damp Risk Atlas ↗](https://bhobbs-0.github.io/damp-risk/)** · **[LinkedIn ↗](https://www.linkedin.com/in/ben-hobbs-608347361/)**
 
 ---
 
-## Selected Work
+## Selected work
 
 <a href="https://github.com/BHobbs-0/social-housing-pressure">
   <picture>
@@ -15,7 +15,7 @@ I've spent almost ten years in English social housing. I started on the phones i
 
 **[Social Housing Pressure](https://github.com/BHobbs-0/social-housing-pressure)** · `Power BI · DAX · Python`
 
-Star-schema dashboard reconciling 29 official datasets across 296 English councils, tracking 135,580 households and 177,530 children in temporary accommodation (56% in London).
+I built a star-schema Power BI dashboard comparing social housing and homelessness across all 296 English councils, using 29 official spreadsheets cleaned and validated in Python. London has 15% of England's households but 56% of households in temporary accommodation, while numbers outside London have more than doubled since 2019.
 
 **[Report (PDF)](https://github.com/BHobbs-0/social-housing-pressure/blob/main/docs/SocialHousingPressure.pdf)** · **[Walkthrough GIF](https://github.com/BHobbs-0/social-housing-pressure/blob/main/docs/images/walkthrough.gif)** · **[Repository](https://github.com/BHobbs-0/social-housing-pressure)**
 
@@ -30,7 +30,7 @@ Star-schema dashboard reconciling 29 official datasets across 296 English counci
       </a>
       <br><br>
       <strong><a href="https://github.com/BHobbs-0/damp-risk">Damp Risk Atlas</a></strong> · <code>Python · Web App</code>
-      <p>Combines 2.86m EPCs with English Housing Survey damp rates across 6,856 neighbourhoods, showing property-led targeting catches 23% of cases vs 13% by area.</p>
+      <p>Which social homes are most likely to have damp? I combined 2.86m energy certificates (EPCs) with English Housing Survey rates across 6,856 neighbourhoods. Inspecting the riskiest 10% of homes catches 23% of estimated damp cases, compared with 13% by area.</p>
       <strong><a href="https://bhobbs-0.github.io/damp-risk/">Live Atlas ↗</a></strong> · <strong><a href="https://github.com/BHobbs-0/damp-risk">Repository</a></strong>
     </td>
     <td width="50%" valign="top">
@@ -42,7 +42,7 @@ Star-schema dashboard reconciling 29 official datasets across 296 English counci
       </a>
       <br><br>
       <strong><a href="https://github.com/BHobbs-0/social-housing-energy-risk">Social Housing Energy Risk</a></strong> · <code>Python · scikit-learn</code>
-      <p>Scores 3.03m social homes (4.1m EPCs) ahead of the April 2030 band C target, estimating 10% to 22% remain below C by 2030 depending on retrofit pace.</p>
+      <p>Old certificates overstate the problem. Modelling 3.03m social homes across 4.1m EPCs, roughly 20% sit below band C today, with 10% to 22% still below C by April 2030 depending on retrofit pace and reassessment trends.</p>
       <strong><a href="https://github.com/BHobbs-0/social-housing-energy-risk/blob/main/reports/findings.md">Findings</a></strong> · <strong><a href="https://github.com/BHobbs-0/social-housing-energy-risk">Repository</a></strong>
     </td>
   </tr>
@@ -60,14 +60,14 @@ Star-schema dashboard reconciling 29 official datasets across 296 English counci
     </td>
     <td width="46%" valign="middle">
       <strong><a href="https://github.com/BHobbs-0/tsm-sector-analysis">Tenant Satisfaction Drivers</a></strong> · <code>Python · statsmodels</code>
-      <p>Explains satisfaction variation across 353 social landlords using RSH Tenant Satisfaction Measures, SDR stock data, and IMD 2025 deprivation.</p>
-      <p>Uses 2,048-subset dominance analysis to isolate Stage 2 escalated complaints as the strongest negative driver (Spearman <em>r</em> = −0.65; −3.9 pts) and flags a +3.9 pt bias when landlords' own staff run interviews.</p>
-      <strong><a href="https://github.com/BHobbs-0/tsm-sector-analysis/blob/main/reports/findings.md">Full findings</a></strong> · <strong><a href="https://github.com/BHobbs-0/tsm-sector-analysis">Repository</a></strong>
+      <p>I compared Tenant Satisfaction Measures across 353 social landlords, then modelled overall satisfaction across 195 housing associations using stock and local deprivation data.</p>
+      <p>Among management measures, escalated complaints show the strongest negative link with satisfaction. Scores also sit 3.9 points higher than the model predicts across the 26 associations where landlords' own staff carry out the interviews.</p>
+      <strong><a href="https://github.com/BHobbs-0/tsm-sector-analysis/blob/main/reports/findings.md">Findings</a></strong> · <strong><a href="https://github.com/BHobbs-0/tsm-sector-analysis">Repository</a></strong>
     </td>
   </tr>
 </table>
 
-## Stack & Domain
+## Stack & domain
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/sql-dark.svg"><img src="assets/badges/sql-light.svg" height="28" alt="SQL"></picture>
@@ -87,5 +87,4 @@ Star-schema dashboard reconciling 29 official datasets across 296 English counci
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/github-actions-dark.svg"><img src="assets/badges/github-actions-light.svg" height="28" alt="GitHub Actions"></picture>
 </p>
 
-- **Housing & Regulatory:** RSH Statistical Data Return (SDR) · Tenant Satisfaction Measures (TSMs) · EPC & English Housing Survey data
-- **Credentials:** IBM Data Science Professional Certificate
+**Housing & regulation:** Regulator of Social Housing (SDR & Tenant Satisfaction Measures) · Energy Performance Certificates (EPCs) · English Housing Survey · English Indices of Deprivation (IMD)
