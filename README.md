@@ -1,40 +1,80 @@
-<h1 align="center">Hi, I'm Ben 👋</h1>
-<p align="center"><b>Data analyst in social housing</b> · SQL · Power BI · Python · Wiltshire, UK</p>
+# Ben Hobbs
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ben-hobbs-608347361/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+**Data analyst in social housing** · SQL · Power BI · Python · Wiltshire, UK
+
+[Live Damp Risk Atlas](https://bhobbs-0.github.io/damp-risk/) · [LinkedIn](https://www.linkedin.com/in/ben-hobbs-608347361/)
+
+I've spent almost ten years in English social housing. I started on the phones in customer service, moved into complaints, and progressed into data, so I know what sits behind the numbers. Day to day I build reporting and analysis in SQL and Power BI, and I led my previous landlord's annual Statistical Data Return (SDR) to the regulator. Outside work I build open-data tools and models covering England's social housing stock.
 
 ---
 
-### 🏠 About me
-I've spent almost ten years in social housing. I started on the phones in customer service, moved into the complaints team and then into data, so I know what's behind the numbers. Day to day I build reporting and analysis with SQL and Power BI, and I led my previous landlord's annual Statistical Data Return to the regulator. Outside work I build projects on public housing data, and I've completed the IBM Data Science Professional Certificate.
+## Selected Work
 
-### 📊 Projects
-**[Where is social housing under most pressure?](https://github.com/BHobbs-0/social-housing-pressure)**
-A Power BI dashboard comparing social housing supply with homelessness pressure across England's 296 councils, built from official statistics. Temporary accommodation is at a record 135,580 households, and nine of the ten councils under most pressure are in London.
+### [Damp Risk Atlas](https://github.com/BHobbs-0/damp-risk)
 
-![Power BI](https://img.shields.io/badge/Power_BI-3A3644?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-3A3644?style=flat-square) ![star schema](https://img.shields.io/badge/star_schema-3A3644?style=flat-square) ![data validation](https://img.shields.io/badge/data_validation-3A3644?style=flat-square)
+<a href="https://bhobbs-0.github.io/damp-risk/">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/figures/damp-risk-phone-dark.png">
+    <source media="(max-width: 600px)" srcset="assets/figures/damp-risk-phone-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/figures/damp-risk-desktop-dark.png">
+    <img src="assets/figures/damp-risk-desktop-light.png" width="100%" alt="Damp Risk Atlas: roughly 1 in 14 social homes (~203,000) estimated to have damp. Bar chart compares inspecting the riskiest 10% of homes (23% of cases caught) against the riskiest areas (13%) and random sampling (10%).">
+  </picture>
+</a>
 
-**[Which social homes will miss EPC C?](https://github.com/BHobbs-0/social-housing-energy-risk)**
-Predicts, explains and forecasts which of England's 3 million social rented homes will miss the 2030 EPC band C target, using over 4 million Energy Performance Certificates. About one in five is likely to be below C today, and at the recent pace around 310,000 would still miss the target in 2030.
+Combines 2.86 million energy certificates with English Housing Survey damp rates across 6,856 neighbourhoods and 296 councils to test property-led vs area-led inspection targeting. Pre-1919 homes and EPC E–G homes each carry 3.9× the odds of damp, so targeting the riskiest 10% of homes catches 23% of estimated cases against 13% by neighbourhood.
 
-![gradient boosting](https://img.shields.io/badge/gradient_boosting-2E7D5B?style=flat-square) ![partial dependence](https://img.shields.io/badge/partial_dependence-2E7D5B?style=flat-square) ![forecasting](https://img.shields.io/badge/forecasting-2E7D5B?style=flat-square) ![national-scale data](https://img.shields.io/badge/national--scale_data-2E7D5B?style=flat-square)
+**[Live dashboard](https://bhobbs-0.github.io/damp-risk/)** · **[Full write-up](https://github.com/BHobbs-0/damp-risk/blob/main/reports/write-up.md)** · **[Model notebook](https://github.com/BHobbs-0/damp-risk/blob/main/notebooks/02_model.ipynb)** · **[Repository](https://github.com/BHobbs-0/damp-risk)**
 
-**[What drives tenant satisfaction in social housing?](https://github.com/BHobbs-0/tsm-sector-analysis)**
-Explains why tenant satisfaction differs between 353 social landlords, using the regulator's Tenant Satisfaction Measures. Escalated complaints have the strongest link with low satisfaction, and being listened to is the biggest opportunity for landlords.
+### [Where is social housing under the most pressure in England?](https://github.com/BHobbs-0/social-housing-pressure)
 
-![regression](https://img.shields.io/badge/regression-5A4FCF?style=flat-square) ![cross-validation](https://img.shields.io/badge/cross--validation-5A4FCF?style=flat-square) ![regression to the mean](https://img.shields.io/badge/regression_to_the_mean-5A4FCF?style=flat-square) ![dominance analysis](https://img.shields.io/badge/dominance_analysis-5A4FCF?style=flat-square)
+<a href="https://github.com/BHobbs-0/social-housing-pressure">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/figures/social-housing-pressure-phone-dark.png">
+    <source media="(max-width: 600px)" srcset="assets/figures/social-housing-pressure-phone-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/figures/social-housing-pressure-desktop-dark.png">
+    <img src="assets/figures/social-housing-pressure-desktop-light.png" width="100%" alt="Social Housing Pressure: 135,580 households and 177,530 children in temporary accommodation as of March 2026. Split bars show London holds 15% of all households but 56% of temporary accommodation.">
+  </picture>
+</a>
 
-### 🛠️ Tools
-[![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)](https://learn.microsoft.com/en-us/sql/t-sql/language-reference)
-[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)](https://www.microsoft.com/en-gb/power-platform/products/power-bi)
-[![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square)](https://learn.microsoft.com/en-us/dax/)
-[![Power Query](https://img.shields.io/badge/Power_Query-F2C811?style=flat-square)](https://learn.microsoft.com/en-us/power-query/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
-[![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
-[![statsmodels](https://img.shields.io/badge/statsmodels-4B8BBE?style=flat-square)](https://www.statsmodels.org)
-[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://docs.github.com/en/actions)
-[![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)](https://www.microsoft.com/en-gb/microsoft-365/excel)
+Interactive Power BI star-schema dashboard built in DAX on top of 29 official datasets cleaned and validated in Python across all 296 English councils. Temporary accommodation stands at 135,580 households (177,530 children) at the end of March 2026, with London holding 15% of England's households but 56% of temporary accommodation.
+
+**[Repository & walkthrough](https://github.com/BHobbs-0/social-housing-pressure)** · **[Walkthrough GIF](https://github.com/BHobbs-0/social-housing-pressure/blob/main/docs/images/walkthrough.gif)** · **[Full report (PDF)](https://github.com/BHobbs-0/social-housing-pressure/blob/main/docs/SocialHousingPressure.pdf)**
+
+### [Which social homes are at risk of missing EPC C?](https://github.com/BHobbs-0/social-housing-energy-risk)
+
+<a href="https://github.com/BHobbs-0/social-housing-energy-risk">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/figures/social-housing-energy-risk-phone-dark.png">
+    <source media="(max-width: 600px)" srcset="assets/figures/social-housing-energy-risk-phone-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/figures/social-housing-energy-risk-desktop-dark.png">
+    <img src="assets/figures/social-housing-energy-risk-desktop-light.png" width="100%" alt="Social Housing Energy Risk: 34% of social homes sit below EPC C on latest certificates, falling to 20% (~609,000) if reassessed today, and 10% to 22% by April 2030 across 3.03m homes.">
+  </picture>
+</a>
+
+Gradient boosting, partial dependence, and 2030 scenario forecasting across 3.03 million social rented homes (4.1 million EPCs, 296 councils). While 34% sit below band C on their latest certificate, around 20% (~609,000) would sit below C if reassessed today, leaving 10% to 22% (312,000 to 672,000 homes) below C by April 2030 depending on retrofit pace.
+
+**[Full findings](https://github.com/BHobbs-0/social-housing-energy-risk/blob/main/reports/findings.md)** · **[Council forecasts (CSV)](https://github.com/BHobbs-0/social-housing-energy-risk/blob/main/reports/england/forecast_by_area.csv)** · **[Repository](https://github.com/BHobbs-0/social-housing-energy-risk)**
+
+### [What drives tenant satisfaction in social housing?](https://github.com/BHobbs-0/tsm-sector-analysis)
+
+<a href="https://github.com/BHobbs-0/tsm-sector-analysis">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/figures/tsm-sector-analysis-phone-dark.png">
+    <source media="(max-width: 600px)" srcset="assets/figures/tsm-sector-analysis-phone-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/figures/tsm-sector-analysis-desktop-dark.png">
+    <img src="assets/figures/tsm-sector-analysis-desktop-light.png" width="100%" alt="Drivers of Tenant Satisfaction across 353 landlords: negative Spearman correlations with satisfaction for Stage 2 complaints (-0.65), Stage 1 complaints (-0.46), and non-decent homes (-0.39), noting a +3.9 pt boost when landlord staff run interviews.">
+  </picture>
+</a>
+
+Analyses two years of Regulator of Social Housing Tenant Satisfaction Measures across 353 landlords alongside SDR stock data and the English Indices of Deprivation 2025. Uses 2,048-subset dominance analysis to isolate Stage 2 escalated complaints as the strongest negative driver (Spearman *r* = −0.65; −3.9 pts), while catching a +3.9 pt survey-mode bias when landlords' own staff conduct interviews.
+
+**[Full findings](https://github.com/BHobbs-0/tsm-sector-analysis/blob/main/reports/findings.md)** · **[Regression notebook](https://github.com/BHobbs-0/tsm-sector-analysis/blob/main/notebooks/03_regression_model.ipynb)** · **[Repository](https://github.com/BHobbs-0/tsm-sector-analysis)**
+
+---
+
+## Stack & Domain
+
+- **BI & Data Engineering:** SQL · Power BI (DAX, Power Query, star-schema modelling) · Excel · Python data validation
+- **Statistical & ML Analysis:** Python (`pandas`, `scikit-learn`, `statsmodels`, `SciPy`, `Matplotlib`) · dominance analysis · forecasting · GitHub Actions
+- **Housing & Regulatory:** RSH Statistical Data Return (SDR) · Tenant Satisfaction Measures (TSMs) · EPC & English Housing Survey data
+- **Credentials:** IBM Data Science Professional Certificate
